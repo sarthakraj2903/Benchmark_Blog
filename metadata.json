@@ -1,0 +1,6 @@
+{
+  "name": "The Multilingual Collapse: TTS Analysis Blog",
+  "description": "An interactive data-driven analysis of 50k+ human votes revealing TTS model performance beyond English, featuring interactive rankings, defect rates, and native rater comments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
